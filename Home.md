@@ -4,7 +4,7 @@
 Add this depedency to TOML
 ``` rust
 [dependencies]
-lexical_scanner = "0.1.4"
+lexical_scanner = "0.1.6"
 ```
 
 ## Basic Example
