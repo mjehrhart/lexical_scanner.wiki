@@ -7,7 +7,7 @@ Add this depedency to TOML
 lexical_scanner = "0.1.4"
 ```
 
-## Basic Usage
+## Basic Example
 ``` rust
 use lexical_scanner;
 
