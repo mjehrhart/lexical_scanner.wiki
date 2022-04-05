@@ -7,9 +7,8 @@ Add this depedency to TOML
 lexical_scanner = "0.1.6"
 ```
 
-## Basic Example
-The two ways to perform a lexical scan is to pass in file path or pass in a string. Passing in a string is mostly used for testing while passing in a file path is common for every day work.  A lexical scanner can produces thousand of tokens very quickly. For this reason, it is best to use a file path.
-
+## Basic Usage
+The two ways to perform a lexical scan is to pass in file path or pass in a string. Passing in a string is mostly used for testing while passing in a file path is common for every day work. A lexical scanner can produces thousand of tokens very quickly. For this reason, it is best to use a file path.
 ``` rust
 use lexical_scanner;
 
@@ -18,7 +17,19 @@ fn main() {
     let token_list = lexical_scanner::lexer(&path); 
 }
 ```
-That is all there is to do!  The lexical scanner returns a Vec<Token> for the user to handle as needed. Below is a simple way to view the tokens for unit testing:
+That is all there is to do!  The lexical scanner returns a Vec<Token> for the user to handle as needed. 
+
+To test with a string, all you need to do is call this
+``` rust
+use lexical_scanner;
+
+fn main() {
+    let text = "Water is a good choice of drink!";
+    let token_list = lexical_scanner::lexer_as_str(&text); 
+}
+```
+
+Below is a simple way to view the tokens for unit testing:
 ``` rust
 for (i, token) in token_list.iter().enumerate(){
     println!("{}. {:?}", i, token);
