@@ -1,4 +1,5 @@
-# Documentation.
+# Documentation
+Lexical_scanner does not use any regex at all (that's a good thing). 
 
 ## Setup
 Add this depedency to TOML
